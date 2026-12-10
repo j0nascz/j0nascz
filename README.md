@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I'm Jonas 
 
-<!--
-**j0nascz/j0nascz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Sc. student in Statistics and Data Science at LMU Munich (minor: Computer Science). 
 
-Here are some ideas to get you started:
+🎓 Statistics & Data Science, LMU München — since 2023
+📍 Munich, Germany
+🗣️ German & Chinese (native) · English (fluent) · French (B1)
+🛠️ R (tidyverse, ggplot2) · Python (pandas, networkx) · Excel · LaTeX · Git
+📚 Currently learning: SQL
+🔍 Looking for a working student position in data analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📂 Featured projects
+- [NHANES Health Data Analysis](https://github.com/j0nascz/PRAXISPROJEKT-GRUPPE-F-NHANES): cleaning, analyzing and visualizing US health data in R (group project)
+- [Community Detection in Protein Networks](https://github.com/j0nascz/Paper_SMNCA): comparing Louvain and Leiden with the Adjusted Rand Index in Python, written up as an English paper
+
