@@ -1,4 +1,4 @@
-Hi, I'm Jonas 
+##Hi, I'm Jonas 
 
 B.Sc. student in Statistics and Data Science at LMU Munich (minor: Computer Science). 
 
