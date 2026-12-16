@@ -5,8 +5,7 @@ B.Sc. student in Statistics and Data Science at LMU Munich (minor: Computer Scie
 🎓 Statistics & Data Science, LMU München — since 2023
 📍 Munich, Germany
 🗣️ German & Chinese (native) · English (fluent) · French (B1)
-🛠️ R (tidyverse, ggplot2) · Python (pandas, networkx) · Excel · LaTeX · Git
-📚 Currently learning: SQL
+🛠️ R · Python · Excel · LaTeX · Git
 🔍 Looking for a working student position in data analytics
 
 # 📂 Featured projects
